@@ -25,11 +25,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dulcv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=dark">
-    <img src="https://github-readme-stats.vercel.app/api?username=dulcv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=light" height="170" alt="Estadísticas de GitHub" />
+    <img src="https://github-readme-stats.vercel.app/api?username=dulcv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=default" height="170" alt="Estadísticas de GitHub" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dulcv&layout=compact&hide_border=true&theme=dark">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulcv&layout=compact&hide_border=true&theme=light" height="170" alt="Lenguajes principales" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dulcv&layout=compact&hide_border=true&theme=default" height="170" alt="Lenguajes principales" />
   </picture>
 </p>
 
@@ -45,7 +45,7 @@
 ## Actividad reciente
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dulcv&bg_color=0d1117&color=58a6ff&line=58a6ff&point=79c0ff&area=true&area_color=58a6ff&hide_border=true&radius=16" alt="Gráfico de actividad" />
+  <img src="https://ghchart.rshah.org/4096ff/dulcv" alt="Gráfico de actividad de los últimos 12 meses" />
 </p>
 
 ---
