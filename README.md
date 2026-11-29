@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:58a6ff,100:79c0ff&height=200&section=header" alt="Banner" />
+  <img src="https://raw.githubusercontent.com/dulcv/dulcv/main/assets/banner.jpg" alt="Escritorio de estudio pixel art a las 2 AM" width="100%" />
 </p>
+
 
 <h1 align="center">Hola, soy Dulce</h1>
 
